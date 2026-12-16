@@ -42,6 +42,11 @@ void loop() {
   }
   Serial.print("colour=");
   Serial.print((int)reading.id);
+  // The lesson 7.2 WonderMV colour result includes the detected blob centre.
+  Serial.print(" pixel_x=");
+  Serial.print((int)reading.x);
+  Serial.print(" pixel_y=");
+  Serial.print((int)reading.y);
   Serial.print(" range_mm=");
   Serial.print(mm);
   Serial.print(" simulated_layers=");

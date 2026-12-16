@@ -1,0 +1,330 @@
+[
+  {
+    "case": "fallen+noise",
+    "seed": 5300000,
+    "v4": "height uncertain",
+    "v4_events": [
+      "Pick green",
+      "Pick blue"
+    ],
+    "v5": "alignment",
+    "v5_events": [
+      "Pick green",
+      "Pick blue",
+      "Recover remaining base",
+      "Pick blue",
+      "Pick red"
+    ]
+  },
+  {
+    "case": "fallen+miss",
+    "seed": 5300001,
+    "v4": "height uncertain",
+    "v4_events": [],
+    "v5": "unverified face",
+    "v5_events": [
+      "Pick blue",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick blue"
+    ]
+  },
+  {
+    "case": "fallen+slip",
+    "seed": 5300002,
+    "v4": "height uncertain",
+    "v4_events": [
+      "Pick red",
+      "Grip lost - rescan",
+      "Pick red",
+      "Pick green",
+      "Recover remaining base",
+      "Pick green"
+    ],
+    "v5": "alignment",
+    "v5_events": [
+      "Pick red",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick red",
+      "Pick green",
+      "Recover remaining base",
+      "Pick green",
+      "Pick blue"
+    ]
+  },
+  {
+    "case": "shift+fallen",
+    "seed": 5300003,
+    "v4": "grip retries exhausted",
+    "v4_events": [
+      "Pick green",
+      "Grip lost - rescan",
+      "Pick green",
+      "Grip lost - rescan",
+      "Pick green",
+      "Grip lost - rescan"
+    ],
+    "v5": "grip retries exhausted",
+    "v5_events": [
+      "Pick green",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick green",
+      "Pick red",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick red",
+      "Recover remaining base",
+      "Pick blue",
+      "Grip lost - rescan"
+    ]
+  },
+  {
+    "case": "moving+fallen",
+    "seed": 5300004,
+    "v4": "grip retries exhausted",
+    "v4_events": [
+      "Pick blue",
+      "Grip lost - rescan",
+      "Pick blue",
+      "Grip lost - rescan",
+      "Pick blue",
+      "Grip lost - rescan"
+    ],
+    "v5": "grip retries exhausted",
+    "v5_events": [
+      "Pick blue",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick blue",
+      "Pick green",
+      "Corrected in flight",
+      "Recover remaining base",
+      "Pick green",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick green",
+      "Grip lost - rescan"
+    ]
+  },
+  {
+    "case": "touching+fallen",
+    "seed": 5300005,
+    "v4": "height uncertain",
+    "v4_events": [
+      "Pick red",
+      "Pick blue"
+    ],
+    "v5": "unverified face",
+    "v5_events": [
+      "Pick red",
+      "Pick blue",
+      "Recover remaining base",
+      "Pick green",
+      "Pull back blue"
+    ]
+  },
+  {
+    "case": "cluster+fallen+noise",
+    "seed": 5300006,
+    "v4": "height uncertain",
+    "v4_events": [],
+    "v5": "grip retries exhausted",
+    "v5_events": [
+      "Separate to staging area",
+      "Pick green",
+      "Grip lost - rescan",
+      "Reorder after missed grasp",
+      "Separate to staging area",
+      "Pick green",
+      "Grip lost - rescan",
+      "Reorder after missed grasp",
+      "Separate to staging area",
+      "Pick green",
+      "Grip lost - rescan"
+    ]
+  },
+  {
+    "case": "restricted+fallen+miss",
+    "seed": 5300007,
+    "v4": "height uncertain",
+    "v4_events": [
+      "Nudge red"
+    ],
+    "v5": "alignment",
+    "v5_events": [
+      "Nudge red",
+      "Pick blue",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick blue",
+      "Pick red",
+      "Recover remaining base",
+      "Pick green",
+      "Pick red"
+    ]
+  },
+  {
+    "case": "partial+fallen",
+    "seed": 5300008,
+    "v4": "range uncertain",
+    "v4_events": [],
+    "v5": "unstable tower",
+    "v5_events": [
+      "Recognised existing base",
+      "Pick green",
+      "Recover remaining base",
+      "Pick green"
+    ]
+  },
+  {
+    "case": "moving+miss+noise",
+    "seed": 5300009,
+    "v4": "height uncertain",
+    "v4_events": [],
+    "v5": "pass",
+    "v5_events": [
+      "Pick blue",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick blue",
+      "Pick green",
+      "Corrected in flight",
+      "Pick red"
+    ]
+  },
+  {
+    "case": "touching+slip+shift",
+    "seed": 5300010,
+    "v4": "pass",
+    "v4_events": [
+      "Pick red",
+      "Grip lost - rescan",
+      "Pick red",
+      "Pick green",
+      "Pick blue"
+    ],
+    "v5": "pass",
+    "v5_events": [
+      "Pick red",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick red",
+      "Pick green",
+      "Pick blue"
+    ]
+  },
+  {
+    "case": "restricted+moving+noise",
+    "seed": 5300011,
+    "v4": "grip retries exhausted",
+    "v4_events": [
+      "Pick green",
+      "Pick red",
+      "Grip lost - rescan",
+      "Pick red",
+      "Grip lost - rescan",
+      "Pick red",
+      "Grip lost - rescan"
+    ],
+    "v5": "pass",
+    "v5_events": [
+      "Nudge red",
+      "Pick green",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick green",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick green",
+      "Pick red",
+      "Corrected in flight",
+      "Pick blue"
+    ]
+  },
+  {
+    "case": "cluster+miss+noise",
+    "seed": 5300012,
+    "v4": "pass",
+    "v4_events": [
+      "Separate to staging area",
+      "Pick green",
+      "Grip lost - rescan",
+      "Separate to staging area",
+      "Pick green",
+      "Pick green",
+      "Pick blue",
+      "Pick red"
+    ],
+    "v5": "pass",
+    "v5_events": [
+      "Separate to staging area",
+      "Pick green",
+      "Grip lost - rescan",
+      "Reorder after missed grasp",
+      "Separate to staging area",
+      "Pick green",
+      "Pick green",
+      "Pick blue",
+      "Pick red"
+    ]
+  },
+  {
+    "case": "partial+slip",
+    "seed": 5300013,
+    "v4": "height uncertain",
+    "v4_events": [
+      "Recognised existing base",
+      "Pick green",
+      "Grip lost - rescan"
+    ],
+    "v5": "grip retries exhausted",
+    "v5_events": [
+      "Recognised existing base",
+      "Pick green",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick green",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick green",
+      "Grip lost - rescan"
+    ]
+  },
+  {
+    "case": "shift+noise",
+    "seed": 5300014,
+    "v4": "pass",
+    "v4_events": [
+      "Pick green",
+      "Pick red",
+      "Pick blue"
+    ],
+    "v5": "pass",
+    "v5_events": [
+      "Pick green",
+      "Pick red",
+      "Pick blue"
+    ]
+  },
+  {
+    "case": "slip+unstable",
+    "seed": 5300015,
+    "v4": "unstable tower",
+    "v4_events": [
+      "Pick blue",
+      "Grip lost - rescan",
+      "Pick blue",
+      "Pick red"
+    ],
+    "v5": "unstable tower",
+    "v5_events": [
+      "Pick blue",
+      "Grip lost - rescan",
+      "Retry alternate clear grasp",
+      "Pick blue",
+      "Pick red"
+    ]
+  }
+]

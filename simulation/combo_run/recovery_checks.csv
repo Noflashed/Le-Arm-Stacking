@@ -1,0 +1,11 @@
+seed,case,model,result,events,alignment_mm
+1319417,fallen,edge,pass,Pick blue | Pick red | Recover remaining base | Pick red | Pick green,0.9231625465835058
+1319417,fallen,combo,pass,Pick blue | Pick red | Recover remaining base | Pick red | Pick green,0.8656457669552337
+1585617,fallen,edge,pass,Pick green | Pick red | Recover remaining base | Pick blue | Pull back red | Pick red,0.826928801448551
+1585617,fallen,combo,pass,Pick green | Pick red | Recover remaining base | Pick red | Pick blue,0.9224717938378785
+85221,fallen+slip,edge,pass,Pick blue | Grip lost - rescan | Pick blue | Pick red | Recover remaining base | Pick green | Pick red,0.8429721112052507
+85221,fallen+slip,combo,pass,Pick blue | Grip lost - rescan | Pick blue | Pick red | Recover remaining base | Pick red | Pick green,0.9225866018334195
+85222,cluster+fallen+noise,edge,pass,Separate to staging area | Pick green | Pick green | Pick blue | Recover remaining base | Pick blue | Pick red,0.9228787760739293
+85222,cluster+fallen+noise,combo,pass,Separate to staging area | Pick green | Pick green | Pick blue | Recover remaining base | Pick blue | Pick red,0.9223646212595943
+85223,moving+fallen,edge,pass,Pick green | Pick red | Corrected in flight | Recover remaining base | Pick blue | Pull back red | Pick red,0.9230884813732076
+85223,moving+fallen,combo,pass,Pick green | Pick red | Corrected in flight | Recover remaining base | Pick blue | Pick red,0.8609867815317224

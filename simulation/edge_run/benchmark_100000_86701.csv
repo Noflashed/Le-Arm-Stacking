@@ -1,0 +1,25 @@
+seed,scenario,controller,outcome,stable_stop,order,retries,alignment_mm,absolute_mm,peak_mN,events
+86701,normal,original,pass,False,"[1, 2, 0]",0,0.855,1.6602913212030028,30.975884255057352,Pick green | Pick blue | Pick red
+86701,normal,edge,pass,False,"[1, 2, 0]",0,0.862,1.8296431512111635,30.314544945222938,Pick green | Pick blue | Pick red
+86701,touching,original,pass,False,"[1, 0, 2]",0,0.923,1.5434074342929882,35.92126539542625,Pick green | Pick red | Pick blue
+86701,touching,edge,pass,False,"[1, 0, 2]",0,0.87,1.124494514726985,30.62631752276452,Pick green | Pick red | Pick blue
+86701,cluster,original,pass,False,"[1, 2, 0]",0,0.859,0.8988458277652039,38.94435827463418,Separate to staging area | Pick green | Pick green | Pick blue | Pick red
+86701,cluster,edge,pass,False,"[1, 2, 0]",0,0.923,1.4215635794338135,40.89459422868387,Separate to staging area | Pick green | Pick green | Pick blue | Pick red
+86701,restricted,original,pass,False,"[1, 0, 2]",0,1.31,1.5475934680128758,32.7999054312422,Nudge red | Pick green | Pick red | Pick blue
+86701,restricted,edge,pass,False,"[1, 0, 2]",0,0.986,1.5271441683447085,30.512327102155552,Nudge red | Pick green | Pick red | Pick blue
+86701,shift,original,pass,False,"[1, 2, 0]",0,0.923,3.408317559575565,30.975884255057352,Pick green | Pick blue | Pick red
+86701,shift,edge,pass,False,"[1, 2, 0]",0,0.888,3.4835767821255064,30.377998061239005,Pick green | Pick blue | Pick red
+86701,moving,original,pass,False,"[1, 2, 0]",0,0.871,3.9472308627491755,30.975884255057352,Pick green | Pick blue | Corrected in flight | Pick red
+86701,moving,edge,pass,False,"[1, 2, 0]",0,0.873,4.211802926992037,30.237417044272657,Pick green | Pick blue | Corrected in flight | Pick red
+86701,miss,original,pass,False,"[1, 2, 0]",1,0.854,1.6775462391614115,30.971923237045804,Pick green | Grip lost - rescan | Pick green | Pick blue | Pick red
+86701,miss,edge,pass,False,"[1, 2, 0]",1,0.841,1.7927352049620464,30.21456820677011,Pick green | Grip lost - rescan | Pick green | Pick blue | Pick red
+86701,slip,original,pass,False,"[1, 2, 0]",1,0.855,1.6559965008600226,31.0183039943287,Pick green | Grip lost - rescan | Pick green | Pick blue | Pick red
+86701,slip,edge,pass,False,"[1, 2, 0]",1,0.923,2.0557169204172268,30.502198139573725,Pick green | Grip lost - rescan | Pick green | Pick blue | Pick red
+86701,noise,original,pass,False,"[1, 2, 0]",0,0.858,1.8033479891342687,32.541409074779345,Pick green | Pick blue | Pick red
+86701,noise,edge,pass,False,"[1, 2, 0]",0,0.951,1.995107082745774,30.3887499163523,Pick green | Pick blue | Pick red
+86701,partial,original,pass,False,"[0, 2, 1]",0,0.822,0.9414367113646529,30.462449803533207,Recognised existing base | Pick blue | Pick green
+86701,partial,edge,pass,False,"[0, 2, 1]",0,0.923,1.1556503127757405,30.56246550989379,Recognised existing base | Pick blue | Pick green
+86701,fallen,original,pass,False,"[1, 2, 0]",0,0.812,1.6075167804825434,30.975884255057352,Pick green | Pick blue | Recover remaining base | Pick blue | Pick red
+86701,fallen,edge,pass,False,"[1, 2, 0]",0,0.923,1.712077290679028,30.502440209513267,Pick green | Pick blue | Recover remaining base | Pick blue | Pick red
+86701,unstable,original,unstable tower,True,"[1, 2]",0,,,30.975884255057352,Pick green | Pick blue
+86701,unstable,edge,unstable tower,True,"[1, 2]",0,,,29.966122944749067,Pick green | Pick blue

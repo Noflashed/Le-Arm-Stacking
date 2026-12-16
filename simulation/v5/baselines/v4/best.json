@@ -1,0 +1,26 @@
+{
+  "step": 0,
+  "metrics": {
+    "count": 36,
+    "passed": 30,
+    "stops": 0,
+    "failed": 6,
+    "collisions": 1,
+    "mean_alignment": 1.0717,
+    "worst_alignment": 2.4065,
+    "absolute_mm": 1.4782,
+    "mean_peak_mN": 62.0921,
+    "seconds": 79.7784,
+    "retries": 11,
+    "motion": 37.1326,
+    "outcomes": {
+      "pass": 30,
+      "unverified face": 1,
+      "grip retries exhausted": 1,
+      "missing cube": 1,
+      "range uncertain": 1,
+      "unstable tower": 2
+    }
+  },
+  "model": "02580e8c67171c3c7dfb4b91604b0ef425fca23f5c63dd0d9f3b075d14ddda1a"
+}

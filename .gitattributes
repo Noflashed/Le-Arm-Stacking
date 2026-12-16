@@ -1,0 +1,7 @@
+*.zip binary
+*.npy binary
+*.npz binary
+*.gif binary
+*.png binary
+simulation/v8/handoff/** -text whitespace=cr-at-eol
+simulation/v4/baselines/** -text whitespace=cr-at-eol

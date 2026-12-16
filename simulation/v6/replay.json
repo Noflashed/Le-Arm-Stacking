@@ -1,0 +1,25 @@
+{
+  "seed": 7000901,
+  "model": "02580e8c67171c3c7dfb4b91604b0ef425fca23f5c63dd0d9f3b075d14ddda1a",
+  "outcome": "pass",
+  "before_mm": 60.55710636257469,
+  "fallen_mm": 20.23327078858257,
+  "final_mm": 100.79196043306825,
+  "alignment_mm": 1.6193056905683818,
+  "seconds": 97.80400000010295,
+  "events": [
+    "Expand search",
+    "Pick red",
+    "Grip lost - rescan",
+    "Retry alternate clear grasp",
+    "Pick red",
+    "Pick blue",
+    "Recover remaining base",
+    "Fall detected - checking support",
+    "Find displaced cube",
+    "Pick green",
+    "Pull back blue",
+    "Pick blue",
+    "Align over rebuilt support"
+  ]
+}

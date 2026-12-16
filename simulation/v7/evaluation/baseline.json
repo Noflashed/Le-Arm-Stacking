@@ -1,0 +1,211 @@
+{
+  "count": 1000,
+  "passed": 847,
+  "stops": 3,
+  "failed": 150,
+  "collisions": 6,
+  "mean_alignment": 1.0854,
+  "worst_alignment": 2.9775,
+  "absolute_mm": 1.5174,
+  "mean_peak_mN": 55.0134,
+  "seconds": 59.4836,
+  "retries": 166,
+  "motion": 20.4035,
+  "outcomes": {
+    "pass": 847,
+    "unverified face": 7,
+    "unstable tower": 38,
+    "alignment": 34,
+    "missing cube": 54,
+    "lost support": 5,
+    "grip retries exhausted": 8,
+    "position": 1,
+    "collision": 2,
+    "outside workspace": 1,
+    "height uncertain": 2,
+    "unsafe drift": 1
+  },
+  "total": 1000,
+  "name": "baseline",
+  "model": "02580e8c67171c3c7dfb4b91604b0ef425fca23f5c63dd0d9f3b075d14ddda1a",
+  "suite": "6c0363dd0593751c730d16e39a693525451e1ea301203e4ac90009c1e709d4ab",
+  "categories": {
+    "normal": {
+      "count": 150,
+      "passed": 150,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 0.9336,
+      "worst_alignment": 1.9244,
+      "absolute_mm": 1.1847,
+      "mean_peak_mN": 48.3369,
+      "seconds": 54.2692,
+      "retries": 0,
+      "motion": 18.1578,
+      "outcomes": {
+        "pass": 150
+      }
+    },
+    "cluster": {
+      "count": 150,
+      "passed": 150,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 1.0449,
+      "worst_alignment": 2.1102,
+      "absolute_mm": 1.3125,
+      "mean_peak_mN": 46.1725,
+      "seconds": 64.6848,
+      "retries": 0,
+      "motion": 23.4518,
+      "outcomes": {
+        "pass": 150
+      }
+    },
+    "access": {
+      "count": 100,
+      "passed": 100,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 0.9339,
+      "worst_alignment": 2.1538,
+      "absolute_mm": 1.2116,
+      "mean_peak_mN": 41.8173,
+      "seconds": 50.3105,
+      "retries": 0,
+      "motion": 17.1273,
+      "outcomes": {
+        "pass": 100
+      }
+    },
+    "fallen": {
+      "count": 100,
+      "passed": 73,
+      "stops": 0,
+      "failed": 27,
+      "collisions": 0,
+      "mean_alignment": 0.9748,
+      "worst_alignment": 2.1978,
+      "absolute_mm": 1.3167,
+      "mean_peak_mN": 50.5526,
+      "seconds": 71.1887,
+      "retries": 0,
+      "motion": 23.2602,
+      "outcomes": {
+        "pass": 73,
+        "missing cube": 25,
+        "unverified face": 1,
+        "unstable tower": 1
+      }
+    },
+    "grip": {
+      "count": 100,
+      "passed": 100,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 0.9335,
+      "worst_alignment": 1.6426,
+      "absolute_mm": 1.2273,
+      "mean_peak_mN": 43.7763,
+      "seconds": 62.5602,
+      "retries": 100,
+      "motion": 24.6741,
+      "outcomes": {
+        "pass": 100
+      }
+    },
+    "sensors": {
+      "count": 100,
+      "passed": 80,
+      "stops": 0,
+      "failed": 20,
+      "collisions": 0,
+      "mean_alignment": 1.1266,
+      "worst_alignment": 2.8005,
+      "absolute_mm": 1.4179,
+      "mean_peak_mN": 52.9629,
+      "seconds": 58.5226,
+      "retries": 0,
+      "motion": 17.9878,
+      "outcomes": {
+        "pass": 80,
+        "lost support": 4,
+        "unverified face": 3,
+        "alignment": 1,
+        "unstable tower": 4,
+        "missing cube": 8
+      }
+    },
+    "mechanics": {
+      "count": 100,
+      "passed": 71,
+      "stops": 0,
+      "failed": 29,
+      "collisions": 3,
+      "mean_alignment": 1.3949,
+      "worst_alignment": 2.9541,
+      "absolute_mm": 2.5871,
+      "mean_peak_mN": 62.5959,
+      "seconds": 55.218,
+      "retries": 2,
+      "motion": 17.4072,
+      "outcomes": {
+        "pass": 71,
+        "unstable tower": 12,
+        "alignment": 13,
+        "missing cube": 1,
+        "outside workspace": 1,
+        "collision": 1,
+        "unsafe drift": 1
+      }
+    },
+    "foam": {
+      "count": 100,
+      "passed": 90,
+      "stops": 0,
+      "failed": 10,
+      "collisions": 0,
+      "mean_alignment": 1.3943,
+      "worst_alignment": 2.8557,
+      "absolute_mm": 1.8481,
+      "mean_peak_mN": 88.0636,
+      "seconds": 53.8517,
+      "retries": 0,
+      "motion": 17.8118,
+      "outcomes": {
+        "pass": 90,
+        "alignment": 10
+      }
+    },
+    "combined": {
+      "count": 100,
+      "passed": 33,
+      "stops": 3,
+      "failed": 64,
+      "collisions": 3,
+      "mean_alignment": 1.5139,
+      "worst_alignment": 2.9775,
+      "absolute_mm": 3.2474,
+      "mean_peak_mN": 107.9757,
+      "seconds": 78.9916,
+      "retries": 64,
+      "motion": 26.7936,
+      "outcomes": {
+        "unverified face": 3,
+        "unstable tower": 21,
+        "pass": 33,
+        "alignment": 10,
+        "grip retries exhausted": 8,
+        "missing cube": 20,
+        "position": 1,
+        "collision": 1,
+        "height uncertain": 2,
+        "lost support": 1
+      }
+    }
+  }
+}

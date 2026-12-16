@@ -1,0 +1,11 @@
+{
+  "train_layouts": 400,
+  "validation_layouts": 40,
+  "train_samples": 2431,
+  "validation_samples": 243,
+  "epochs": 160,
+  "raw_mean_xy_mm": 0.47310078144073486,
+  "raw_mean_angle_deg": 0.08833304361111778,
+  "trained_mean_xy_mm": 0.1007215678691864,
+  "trained_mean_angle_deg": 0.08833304361111778
+}
