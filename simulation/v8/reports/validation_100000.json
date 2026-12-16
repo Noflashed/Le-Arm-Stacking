@@ -1,0 +1,182 @@
+{
+  "count": 36,
+  "passed": 31,
+  "stops": 0,
+  "failed": 5,
+  "collisions": 1,
+  "mean_alignment": 1.2023,
+  "worst_alignment": 2.3531,
+  "absolute_mm": 1.6409,
+  "mean_peak_mN": 53.627,
+  "seconds": 53.4086,
+  "retries": 7,
+  "motion": 19.1242,
+  "outcomes": {
+    "pass": 31,
+    "missing cube": 2,
+    "unstable tower": 2,
+    "alignment": 1
+  },
+  "total": 36,
+  "name": "validation_100000",
+  "model": "17a05222e062407041402cdfce814bcd5be70f5cfba48813c3f00cdd25f6b544",
+  "suite": "8046479ba67228bfc543407855ac11ca2f2394a179da3a5b9bab14fae00c4aa7",
+  "categories": {
+    "normal": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 0.8069,
+      "worst_alignment": 0.8568,
+      "absolute_mm": 1.0589,
+      "mean_peak_mN": 51.6615,
+      "seconds": 47.707,
+      "retries": 0,
+      "motion": 14.5982,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "cluster": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 1.1799,
+      "worst_alignment": 1.5944,
+      "absolute_mm": 1.6169,
+      "mean_peak_mN": 46.3597,
+      "seconds": 56.766,
+      "retries": 0,
+      "motion": 19.6936,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "access": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 0.9571,
+      "worst_alignment": 1.3707,
+      "absolute_mm": 1.3475,
+      "mean_peak_mN": 41.0183,
+      "seconds": 46.9995,
+      "retries": 0,
+      "motion": 17.1123,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "fallen": {
+      "count": 4,
+      "passed": 3,
+      "stops": 0,
+      "failed": 1,
+      "collisions": 0,
+      "mean_alignment": 0.8786,
+      "worst_alignment": 0.9226,
+      "absolute_mm": 1.1091,
+      "mean_peak_mN": 53.7593,
+      "seconds": 63.8463,
+      "retries": 0,
+      "motion": 21.8235,
+      "outcomes": {
+        "missing cube": 1,
+        "pass": 3
+      }
+    },
+    "grip": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 1.0025,
+      "worst_alignment": 1.2207,
+      "absolute_mm": 1.1483,
+      "mean_peak_mN": 49.3383,
+      "seconds": 59.193,
+      "retries": 4,
+      "motion": 24.948,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "sensors": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 1.1827,
+      "worst_alignment": 2.2334,
+      "absolute_mm": 1.3492,
+      "mean_peak_mN": 57.021,
+      "seconds": 55.3553,
+      "retries": 0,
+      "motion": 18.4661,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "mechanics": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 1.7432,
+      "worst_alignment": 2.2883,
+      "absolute_mm": 3.2718,
+      "mean_peak_mN": 54.2935,
+      "seconds": 48.9293,
+      "retries": 0,
+      "motion": 17.295,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "foam": {
+      "count": 4,
+      "passed": 4,
+      "stops": 0,
+      "failed": 0,
+      "collisions": 0,
+      "mean_alignment": 1.7868,
+      "worst_alignment": 2.3531,
+      "absolute_mm": 2.0928,
+      "mean_peak_mN": 75.5973,
+      "seconds": 51.0823,
+      "retries": 0,
+      "motion": 19.7318,
+      "outcomes": {
+        "pass": 4
+      }
+    },
+    "combined": {
+      "count": 4,
+      "passed": 0,
+      "stops": 0,
+      "failed": 4,
+      "collisions": 1,
+      "mean_alignment": null,
+      "worst_alignment": null,
+      "absolute_mm": null,
+      "mean_peak_mN": null,
+      "seconds": null,
+      "retries": 3,
+      "motion": null,
+      "outcomes": {
+        "unstable tower": 2,
+        "missing cube": 1,
+        "alignment": 1
+      }
+    }
+  }
+}
